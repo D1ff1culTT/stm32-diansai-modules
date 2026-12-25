@@ -1,0 +1,36 @@
+# Keil MDK
+*.uvguix.*
+*.uvoptx
+*.bak
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.htm
+*.lnp
+*.sct
+*.build_log.htm
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# CMake / CLion
+cmake-build-*/
+.idea/
+
+# VSCode / Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
